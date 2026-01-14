@@ -14,7 +14,11 @@ services:
       interval: 10s
       timeout: 3s
       retries: 3
-
+read_only: true
+tmpfs:
+  - /tmp
+cap_drop:
+  - ALL
   nginx:
     image: nginx:alpine
     ports:
